@@ -15,6 +15,7 @@ check() {
 check 1 0 175
 check 2 1 415
 check 0 0 0
+check 100 50 19250
 
 if [ "$failed" = yes ]; then
   exit 1
