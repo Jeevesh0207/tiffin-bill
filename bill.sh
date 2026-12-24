@@ -7,7 +7,7 @@ food=$(($1 * rice + $2 * dal))
 
 echo "Food: $food"
 
-total=$((food + 30))
+total=$((food + 35))
 if [ "$food" = 0 ]; then
   total=0
 fi
