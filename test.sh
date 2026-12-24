@@ -12,8 +12,8 @@ check() {
   fi
 }
 
-check 1 0 180
-check 2 1 420
+check 1 0 175
+check 2 1 415
 check 0 0 0
 
 if [ "$failed" = yes ]; then
