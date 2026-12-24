@@ -1,0 +1,10 @@
+name: Taster
+
+on: push
+
+jobs:
+  taste:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: bash test.sh
